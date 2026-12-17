@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru" data-page="sky">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Две записи Globe at Night на одной интерактивной карте Ориона.">
+  <meta name="theme-color" content="#101017">
+  <title>Две ночи · До последней звезды</title>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/observations.js"></script><script defer src="./assets/orion.js"></script><script defer src="./assets/sky.js"></script><script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="mast frame">
+    <a class="wordmark" href="./index.html" aria-label="До последней звезды, главная"><span aria-hidden="true">✦</span> до последней звезды</a>
+    <nav aria-label="Разделы проекта"><a href="./sky.html" aria-current="page">Небо</a><a href="./places.html">Места</a><a href="./years.html">Годы</a><a href="./data.html">Данные</a></nav>
+  </header>
+  <main class="frame" id="content">
+    <header class="section-head">
+      <div><p class="kicker">Небо</p><h1>Один Орион.<br><em>Две ночи.</em></h1></div>
+      <p>Передвинь границу на карте. Слева и справа одно и то же звёздное поле, показанное при порогах видимости из двух записей Globe at Night.</p>
+    </header>
+    <section aria-label="Сравнение двух наблюдений">
+      <div class="double-controls">
+        <label class="picker warm"><span>Наблюдение слева</span><select id="left-night"></select></label>
+        <label class="picker cool"><span>Наблюдение справа</span><select id="right-night"></select></label>
+      </div>
+      <div class="sky-panel" id="sky-panel">
+        <canvas id="split-sky" role="img" aria-label="Орион при двух порогах видимости"></canvas>
+        <div class="sky-dialog" aria-hidden="true">
+          <div class="sky-stamp warm"><b id="left-mag"></b><span id="left-field"></span></div>
+          <div class="sky-stamp cool"><b id="right-mag"></b><span id="right-field"></span></div>
+        </div>
+        <div class="divider" aria-hidden="true"><span>‹ ›</span></div>
+        <label class="sr-only" for="slider">Граница между двумя наблюдениями</label>
+        <input id="slider" class="sky-slider" type="range" min="0" max="100" value="50">
+      </div>
+      <div class="sky-tools">
+        <span>Зажми и передвинь линию или используй стрелки на клавиатуре.</span>
+        <label class="toggle"><input id="show-guides" type="checkbox" checked> Контур Ориона</label>
+      </div>
+      <p class="chart-note">Порог 6ᵐ означает, что глазу могли быть видны звёзды до шестой звёздной величины. Чем выше порог, тем более тусклые звёзды попадают на карту. Числа на небе относятся к этому полю каталога HYG.</p>
+    </section>
+
+    <section class="next-section">
+      <div><h2>А как обычно видят Орион в этих местах?</h2><p>Сравни выбранные места по всем записям, которые вошли в подборку.</p></div>
+      <a class="cta" href="./places.html" id="to-places">Места <span aria-hidden="true">→</span></a>
+    </section>
+    <noscript><p class="notice">Для интерактивных графиков нужен JavaScript. Таблицы доступны на странице «Данные».</p></noscript>
+  </main>
+  <footer class="footer frame">
+    <span>До последней звезды</span>
+    <a href="./data.html">Globe at Night · HYG v4.1</a>
+  </footer>
+</body>
+</html>

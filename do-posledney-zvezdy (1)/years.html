@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru" data-page="years">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Распределения оценок видимости Ориона в 2019–2025 годах.">
+  <meta name="theme-color" content="#101017">
+  <title>Годы · До последней звезды</title>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/observations.js"></script><script defer src="./assets/orion.js"></script><script defer src="./assets/sky.js"></script><script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="mast frame">
+    <a class="wordmark" href="./index.html" aria-label="До последней звезды, главная"><span aria-hidden="true">✦</span> до последней звезды</a>
+    <nav aria-label="Разделы проекта"><a href="./sky.html">Небо</a><a href="./places.html">Места</a><a href="./years.html" aria-current="page">Годы</a><a href="./data.html">Данные</a></nav>
+  </header>
+  <main class="frame" id="content">
+    <header class="section-head">
+      <div><p class="kicker">Годы</p><h1>Семь сезонов<br><em>наблюдений</em></h1></div>
+      <p>У каждого года своя полоска видимости. Цвета показывают долю записей с каждым порогом. Нажми на год, чтобы увидеть выборку и медиану.</p>
+    </header>
+    <div class="double-controls">
+      <label class="picker warm"><span>Первое место</span><select id="first-place"></select></label>
+      <label class="picker cool"><span>Второе место</span><select id="second-place"></select></label>
+    </div>
+    <section class="timeline" aria-label="Распределения видимости по годам">
+      <div class="year-header"><span>Год</span><span id="year-name-a"></span><span id="year-name-b"></span></div>
+      <div id="year-rows"></div>
+      <div class="spectrum">
+        <span>Порог видимости</span>
+        <ol id="spectrum"></ol>
+      </div>
+      <div class="year-detail" aria-live="polite">
+        <p id="year-detail"></p>
+        <a id="open-year" class="minor-link" href="./places.html">Открыть распределение ↗︎</a>
+      </div>
+    </section>
+    <p class="chart-note">Состав наблюдателей и точек меняется от года к году. Пустая ячейка означает, что в эту подборку для места и года не вошло ни одной записи.</p>
+
+    <section class="next-section">
+      <div><h2>Из чего собралась эта картина?</h2><p>Здесь можно скачать очищенные данные и проверить, как получились графики.</p></div>
+      <a class="cta" href="./data.html">Данные <span aria-hidden="true">→</span></a>
+    </section>
+    <noscript><p class="notice">Для интерактивных графиков нужен JavaScript. Таблицы доступны на странице «Данные».</p></noscript>
+  </main>
+  <footer class="footer frame">
+    <span>До последней звезды</span>
+    <a href="./data.html">Globe at Night · HYG v4.1</a>
+  </footer>
+</body>
+</html>

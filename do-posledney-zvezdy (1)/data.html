@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru" data-page="data">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Источники, методика и CSV проекта «До последней звезды».">
+  <meta name="theme-color" content="#101017">
+  <title>Данные · До последней звезды</title>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/observations.js"></script><script defer src="./assets/orion.js"></script><script defer src="./assets/sky.js"></script><script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="mast frame">
+    <a class="wordmark" href="./index.html" aria-label="До последней звезды, главная"><span aria-hidden="true">✦</span> до последней звезды</a>
+    <nav aria-label="Разделы проекта"><a href="./sky.html">Небо</a><a href="./places.html">Места</a><a href="./years.html">Годы</a><a href="./data.html" aria-current="page">Данные</a></nav>
+  </header>
+  <main class="frame" id="content">
+    <header class="section-head">
+      <div><p class="kicker">Методика</p><h1>Откуда взялись<br><em>звёзды</em></h1></div>
+      <p>Два открытых набора данных связывают субъективную оценку неба и реальные координаты звёзд.</p>
+    </header>
+    <div class="method-grid">
+      <section>
+        <h2>Наблюдения</h2>
+        <p>Участники Globe at Night сравнивали вид неба с эталонными картами Ориона. Оттуда взят порог видимости от 1ᵐ до 7ᵐ. Чем выше цифра, тем слабее звёзды, видимые в этой записи.</p>
+        <p id="method-count"></p>
+        <a class="minor-link" href="./data/observations.csv" download>Скачать выборку CSV ↘︎</a>
+        <p class="source"><a href="https://globeatnight.org/maps-data/">Globe at Night / NSF NOIRLab ↗︎</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 ↗︎</a></p>
+      </section>
+      <section>
+        <h2>Карта Ориона</h2>
+        <p>Координаты и видимые звёздные величины взяты из HYG v4.1. В схеме звезда появляется, когда её величина укладывается в порог выбранной записи. Поворот неба относительно горизонта и локальные препятствия в модель не входят.</p>
+        <p id="catalog-count"></p>
+        <a class="minor-link" href="./data/orion.csv" download>Скачать каталог поля CSV ↘︎</a>
+        <p class="source"><a href="https://github.com/astronexus/HYG-Database/blob/main/hyg/README.md">HYG Database / Astronomy Nexus ↗︎</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 ↗︎</a></p>
+      </section>
+      <section>
+        <h2>Какие записи вошли</h2>
+        <p>Январь–март 2019–2025 годов, созвездие Орион, отметка ясного неба. Взяты валидные записи с порогами 1–7 в радиусе 35 км от центра каждого из шести мест. Солнечная высота рассчитана по времени UTC и координатам по формулам NOAA. Дубликаты по ID удалены.</p>
+        <p class="source"><a href="https://gml.noaa.gov/grad/solcalc/solareqns.PDF">Формулы NOAA ↗︎</a></p>
+      </section>
+      <section>
+        <h2>Как читать сравнение</h2>
+        <p>На графиках доля рассчитывается внутри выбранного места и периода. Медиана — середина упорядоченных оценок. Один наблюдатель мог отправить несколько записей. Распределения описывают выбранные записи, а оценку долгосрочного изменения стоит проверять на повторных измерениях в одних и тех же точках.</p>
+        <p>Картинки на первом экране показывают отдельные ночи. Распределения на странице «Места» дают контекст для этих примеров.</p>
+      </section>
+    </div>
+    <section class="method-findings">
+      <h2>Что видно в выборке</h2>
+      <div id="findings"></div>
+    </section>
+
+    <section class="next-section">
+      <div><h2>Вернуться к Ориону</h2><p>Попробуй подобрать другую пару наблюдений.</p></div>
+      <a class="cta" href="./index.html">В начало <span aria-hidden="true">→</span></a>
+    </section>
+    <noscript><p class="notice">Для интерактивных графиков нужен JavaScript. Таблицы доступны на странице «Данные».</p></noscript>
+  </main>
+  <footer class="footer frame">
+    <span>До последней звезды</span>
+    <a href="./data.html">Globe at Night · HYG v4.1</a>
+  </footer>
+</body>
+</html>

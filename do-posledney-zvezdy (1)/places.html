@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru" data-page="places">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Распределение порогов видимости Ориона по шести районам наблюдения.">
+  <meta name="theme-color" content="#101017">
+  <title>Места · До последней звезды</title>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/observations.js"></script><script defer src="./assets/orion.js"></script><script defer src="./assets/sky.js"></script><script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="mast frame">
+    <a class="wordmark" href="./index.html" aria-label="До последней звезды, главная"><span aria-hidden="true">✦</span> до последней звезды</a>
+    <nav aria-label="Разделы проекта"><a href="./sky.html">Небо</a><a href="./places.html" aria-current="page">Места</a><a href="./years.html">Годы</a><a href="./data.html">Данные</a></nav>
+  </header>
+  <main class="frame" id="content">
+    <header class="section-head">
+      <div><p class="kicker">Места</p><h1>Где видно<br><em>больше</em></h1></div>
+      <p>Порог у каждого наблюдения свой. Сравни доли на одной шкале, а затем открой одну из ночей прямо из графика.</p>
+    </header>
+    <div class="three-controls">
+      <label class="picker warm"><span>Место слева</span><select id="first-place"></select></label>
+      <label class="picker cool"><span>Место справа</span><select id="second-place"></select></label>
+      <label class="picker"><span>Период</span><select id="period"></select></label>
+    </div>
+    <section class="graph" aria-labelledby="bars-heading">
+      <div class="graph-head">
+        <div class="measure warm" id="place-a-stats"></div>
+        <h2 id="bars-heading">Доля записей<br><small>по порогу видимости</small></h2>
+        <div class="measure cool" id="place-b-stats"></div>
+      </div>
+      <div id="bar-rows" class="bar-rows"></div>
+      <div id="bar-axis" class="bar-axis" aria-hidden="true"></div>
+      <p id="place-hint" class="graph-hint">Нажми на полосу, чтобы выбрать наблюдение.</p>
+      <div id="night-link" class="night-link" hidden><span id="night-detail"></span><a class="minor-link" id="open-night" href="./sky.html">Открыть на небе ↗︎</a></div>
+    </section>
+    <p class="chart-note">Каждое место — круг радиусом 35 км от центра. В подборку вошли ясные ночи с января по март, когда Солнце было минимум на 18° ниже горизонта. Объём выборки у мест различается.</p>
+
+    <section class="next-section">
+      <div><h2>Что видно, если пролистать годы?</h2><p>Перейди к тем же местам в архиве по сезонам.</p></div>
+      <a class="cta" href="./years.html" id="to-years">Годы <span aria-hidden="true">→</span></a>
+    </section>
+    <noscript><p class="notice">Для интерактивных графиков нужен JavaScript. Таблицы доступны на странице «Данные».</p></noscript>
+  </main>
+  <footer class="footer frame">
+    <span>До последней звезды</span>
+    <a href="./data.html">Globe at Night · HYG v4.1</a>
+  </footer>
+</body>
+</html>

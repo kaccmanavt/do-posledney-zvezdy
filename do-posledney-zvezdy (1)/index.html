@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru" data-page="index">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Интерактив об Орионе и видимости звёзд на данных Globe at Night.">
+  <meta name="theme-color" content="#101017">
+  <title>До последней звезды</title>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/observations.js"></script><script defer src="./assets/orion.js"></script><script defer src="./assets/sky.js"></script><script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="mast frame">
+    <a class="wordmark" href="./index.html" aria-label="До последней звезды, главная"><span aria-hidden="true">✦</span> до последней звезды</a>
+    <nav aria-label="Разделы проекта"><a href="./sky.html">Небо</a><a href="./places.html">Места</a><a href="./years.html">Годы</a><a href="./data.html">Данные</a></nav>
+  </header>
+  <main class="frame" id="content">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">Орион · 2019–2025</p>
+        <h1>до последней<br><em>звезды</em></h1>
+        <p class="hero-deck">В одних местах у Ориона проступают десятки звёзд. В других остаётся только несколько ярких. Посмотри, как это выглядит на данных реальных наблюдений.</p>
+        <a class="cta" href="./sky.html">Сравнить две ночи <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="hero-sky">
+        <canvas id="hero-sky" role="img" aria-label="Карта звёздного поля вокруг Ориона"></canvas>
+        <figcaption id="hero-caption">Звёздное поле вокруг Ориона</figcaption>
+      </figure>
+    </section>
+    <section class="route" aria-label="Маршрут по проекту">
+      <a href="./sky.html"><h2>Две ночи</h2><p>Проведи границу через Орион и увидишь, какие звёзды проявляются.</p><span aria-hidden="true">→</span></a>
+      <a href="./places.html"><h2>Шесть мест</h2><p>Сравни, сколько наблюдений пришлось на каждый порог видимости.</p><span aria-hidden="true">→</span></a>
+      <a href="./years.html"><h2>Семь сезонов</h2><p>Пролистай архив по годам и посмотри, где данных больше.</p><span aria-hidden="true">→</span></a>
+    </section>
+    <div class="home-source"><span id="home-count"></span><a href="./data.html">Источники и методика <span aria-hidden="true">↗︎</span></a></div>
+    <noscript><p class="notice">Для интерактивных графиков нужен JavaScript. Таблицы доступны на странице «Данные».</p></noscript>
+  </main>
+  <footer class="footer frame">
+    <span>До последней звезды</span>
+    <a href="./data.html">Globe at Night · HYG v4.1</a>
+  </footer>
+</body>
+</html>
